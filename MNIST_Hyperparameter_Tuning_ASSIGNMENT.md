@@ -3,7 +3,7 @@
 ## Course Information
 **Assignment:** Deep Learning Hyperparameter Tuning Lab  
 **Dataset:** MNIST Handwritten Digits  
-**Due Date:** [To be filled by instructor]  
+**Due Date:** Friday, February 20, 2026  
 **Total Points:** 100 points
 
 ---
