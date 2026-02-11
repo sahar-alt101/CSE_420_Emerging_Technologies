@@ -1,4 +1,4 @@
-# MNIST Hyperparameter Tuning - Assignment
+# MNIST Hyperparameter Tuning - Project 1 Part 2 Assignment
 
 ## Course Information
 **Assignment:** Deep Learning Hyperparameter Tuning Lab  
